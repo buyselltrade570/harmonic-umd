@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Booming Bulls Academy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+background:#05070c;
+color:white;
+overflow-x:hidden;
+
+}
+
+
+/* Background */
+
+body::before{
+
+content:"";
+position:fixed;
+width:100%;
+height:100%;
+
+background:
+
+radial-gradient(circle at top,
+rgba(0,255,120,0.15),
+transparent),
+
+linear-gradient(to bottom,
+#000,
+#071018);
+
+z-index:-1;
+
+}
+
+
+/* Container */
+
+.container{
+
+max-width:1100px;
+margin:auto;
+padding:25px;
+
+}
+
+
+/* Hero */
+
+.hero{
+
+text-align:center;
+padding:60px 20px;
+
+}
+
+
+/* Profile */
+
+.profile{
+
+width:220px;
+border-radius:25px;
+box-shadow:0 0 50px #00ff88;
+border:4px solid #00ff88;
+
+animation:float 3s ease-in-out infinite;
+
+}
+
+
+@keyframes float{
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+}
+
+
+/* Logo */
+
+.logo{
+
+width:160px;
+margin-top:30px;
+
+}
+
+
+/* Heading */
+
+h1{
+
+font-size:48px;
+margin-top:25px;
+font-weight:800;
+
+}
+
+
+h1 span{
+
+color:#00ff88;
+
+}
+
+
+.sub{
+
+margin-top:15px;
+font-size:20px;
+color:#ccc;
+
+}
+
+
+/* Cards */
+
+.card{
+
+background:rgba(255,255,255,0.06);
+
+backdrop-filter:blur(15px);
+
+padding:35px;
+margin-top:30px;
+
+border-radius:25px;
+
+border:1px solid rgba(255,255,255,.1);
+
+box-shadow:
+0 0 25px rgba(0,255,100,.15);
+
+}
+
+
+.card h2{
+
+color:#00ff88;
+margin-bottom:20px;
+
+}
+
+
+ul{
+
+list-style:none;
+
+}
+
+
+li{
+
+padding:12px;
+font-size:18px;
+
+}
+
+
+/* Stats */
+
+.stats{
+
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-top:30px;
+
+}
+
+
+.stat{
+
+padding:25px;
+min-width:200px;
+border-radius:20px;
+
+background:#10161f;
+
+box-shadow:
+0 0 25px rgba(0,255,150,.15);
+
+}
+
+
+.stat h3{
+
+font-size:30px;
+color:#00ff88;
+
+}
+
+
+/* Button */
+
+.btn{
+
+display:inline-block;
+
+margin-top:40px;
+
+padding:22px 45px;
+
+font-size:22px;
+
+font-weight:bold;
+
+border-radius:50px;
+
+text-decoration:none;
+
+color:white;
+
+background:
+
+linear-gradient(
+45deg,
+#00ff88,
+#00c853);
+
+box-shadow:
+0 0 40px #00ff88;
+
+transition:.3s;
+
+}
+
+
+.btn:hover{
+
+transform:scale(1.08);
+
+}
+
+
+/* Footer */
+
+.footer{
+
+margin-top:50px;
+padding-bottom:40px;
+text-align:center;
+color:#aaa;
+
+}
+
+
+/* Responsive */
+
+@media(max-width:768px){
+
+h1{
+
+font-size:34px;
+
+}
+
+.sub{
+
+font-size:17px;
+
+}
+
+.profile{
+
+width:180px;
+
+}
+
+}
+
+
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1052654373959111');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1052654373959111&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code --></head>
+<body>
+
+
+<div class="container">
+
+<div class="hero">
+
+
+<!-- YOUR IMAGE -->
+
+<img src="https://i.ibb.co/fb6vWd6/images-1.jpg"
+class="profile">
+
+<h1>
+
+Harmonic Trader<span>Raj</span>
+
+</h1>
+
+
+<p class="sub">
+
+Professional Forex Trader & Mentor
+
+</p>
+
+
+<a href="https://t.me/+EyexlEnZG50xNGQ1"
+class="btn">
+
+JOIN FREE TELEGRAM
+
+</a>
+
+
+</div>
+
+
+
+<div class="card">
+
+<h2>
+
+About Me
+
+</h2>
+
+<p>
+
+I'm Harmonic Trader Raj , a Forex Trader and Mentor. I help aspiring traders understand the Forex market through practical concepts and educational content shared in my Telegram community.
+
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>
+
+What You Will Learn
+
+</h2>
+
+<ul>
+
+<li>✓ Price Action Trading</li>
+
+<li>✓ Risk Management</li>
+
+<li>✓ Market Structure</li>
+
+<li>✓ Trading Psychology</li>
+
+<li>✓ Entry & Exit Strategies</li>
+
+<li>✓ Live Market Analysis</li>
+
+<li>✓ Beginner To Advanced Concepts</li>
+
+</ul>
+
+</div>
+
+
+
+
+<div class="stats">
+
+<div class="stat">
+
+<h3>FREE</h3>
+<p>Learning Content</p>
+
+</div>
+
+
+<div class="stat">
+
+<h3>FOREX</h3>
+<p>Trading Education</p>
+
+</div>
+
+
+<div class="stat">
+
+<h3>24/7</h3>
+<p>Market Insights</p>
+
+</div>
+
+
+</div>
+
+
+
+<div class="card">
+
+<h2>
+
+Join The Community
+
+</h2>
+
+<p>
+
+Become a part of the Harmonic Trader Raj  Telegram community and start learning Forex Trading with structured educational content, market insights, and practical trading knowledge.
+
+</p>
+
+
+<center>
+
+<a href="https://t.me/+EyexlEnZG50xNGQ1"
+class="btn">
+
+JOIN TELEGRAM NOW
+
+</a>
+
+</center>
+
+</div>
+
+
+
+<div class="footer">
+
+© 2026 Harmonic Trader Raj <br>
+
+Learn. Trade. Grow.
+
+</div>
+
+
+</div>
+
+</body>
+</html>
